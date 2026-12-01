@@ -12,7 +12,7 @@ replace github.com/traefik/traefik/dynamic/ext => ./stubs/traefik-ee/ext
 require (
 	github.com/bombsimon/logrusr/v2 v2.0.1
 	github.com/cloudogu/ces-commons-lib v0.3.0
-	github.com/cloudogu/cesapp-lib v0.18.3
+	github.com/cloudogu/cesapp-lib v0.19.0
 	github.com/cloudogu/k8s-dogu-lib/v2 v2.13.0
 	github.com/cloudogu/k8s-dogu-operator/v3 v3.39.2
 	github.com/cloudogu/k8s-exposition-lib v1.0.0
@@ -139,12 +139,4 @@ require (
 	sigs.k8s.io/structured-merge-diff/v6 v6.4.2 // indirect
 	sigs.k8s.io/yaml v1.6.0 // indirect
 	software.sslmate.com/src/go-pkcs12 v0.7.4 // indirect
-)
-
-replace github.com/cloudogu/cesapp-lib => github.com/cloudogu/cesapp-lib v0.0.0-20261127134102-ef33397829b4
-
-// Mirror traefik's replace directives (ignored for dependencies) so the full module graph resolves (e.g. for IDEs).
-replace (
-	github.com/abbot/go-http-auth => github.com/containous/go-http-auth v0.4.1-0.20260804094822-b975dcaa8c48
-	github.com/gorilla/mux => github.com/containous/mux v0.0.0-20250523120546-41b6ec3aed59
 )
