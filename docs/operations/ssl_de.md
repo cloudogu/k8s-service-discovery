@@ -22,4 +22,5 @@ In der global Config ist der Typ des Zertifikats zu finden:
 - `certificate/type`
 
 Wenn die FQDN geändert wird und ein selbst-signiertes SSL-Zertifikat verwendet wird, wird dieses automatisch neu generiert und angewendet.
+Die FQDN wird dabei nur als Subject Alternative Name (SAN) und nicht als Common Name (CN) gesetzt, sodass auch FQDNs mit mehr als 64 Zeichen unterstützt werden.
 Bei FQDN-Änderungen müssen zusätzlich auch die Dogus neu gestartet werden, damit sie diese Änderung erhalten.

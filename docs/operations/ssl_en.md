@@ -22,4 +22,5 @@ The type of certificate can be found in the global config:
 - `certificate/type`
 
 If the FQDN is changed and a self-signed SSL certificate is used, this is automatically regenerated and applied.
+The FQDN is only set as a Subject Alternative Name (SAN) and not as the common name (CN), so FQDNs longer than 64 characters are supported.
 In the case of FQDN changes, the Dogus must also be restarted so that they receive this change.

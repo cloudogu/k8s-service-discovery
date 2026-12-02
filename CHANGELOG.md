@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v6.1.7] - 2026-12-02
+### Fixed
+- [#129] Self-signed certificates no longer set the FQDN as common name (CN), so FQDNs longer than 64 characters are supported (update cesapp-lib to v0.19.0)
+
 ## [v6.1.6] - 2026-11-25
 ### Added
 - [#127] exposition-crd as component dependency
