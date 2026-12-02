@@ -3,10 +3,10 @@
 package main
 
 import (
-	"k8s.io/client-go/tools/events"
 	"k8s.io/client-go/tools/record"
 	cache "sigs.k8s.io/controller-runtime/pkg/cache"
 	client "sigs.k8s.io/controller-runtime/pkg/client"
+	"sigs.k8s.io/controller-runtime/pkg/recorder"
 
 	config "sigs.k8s.io/controller-runtime/pkg/config"
 
@@ -561,19 +561,19 @@ func (_c *mockK8sManager_GetConverterRegistry_Call) RunAndReturn(run func() conv
 }
 
 // GetEventRecorder provides a mock function with given fields: name
-func (_m *mockK8sManager) GetEventRecorder(name string) events.EventRecorder {
+func (_m *mockK8sManager) GetEventRecorder(name string) recorder.EventRecorder {
 	ret := _m.Called(name)
 
 	if len(ret) == 0 {
 		panic("no return value specified for GetEventRecorder")
 	}
 
-	var r0 events.EventRecorder
-	if rf, ok := ret.Get(0).(func(string) events.EventRecorder); ok {
+	var r0 recorder.EventRecorder
+	if rf, ok := ret.Get(0).(func(string) recorder.EventRecorder); ok {
 		r0 = rf(name)
 	} else {
 		if ret.Get(0) != nil {
-			r0 = ret.Get(0).(events.EventRecorder)
+			r0 = ret.Get(0).(recorder.EventRecorder)
 		}
 	}
 
@@ -598,12 +598,12 @@ func (_c *mockK8sManager_GetEventRecorder_Call) Run(run func(name string)) *mock
 	return _c
 }
 
-func (_c *mockK8sManager_GetEventRecorder_Call) Return(_a0 events.EventRecorder) *mockK8sManager_GetEventRecorder_Call {
+func (_c *mockK8sManager_GetEventRecorder_Call) Return(_a0 recorder.EventRecorder) *mockK8sManager_GetEventRecorder_Call {
 	_c.Call.Return(_a0)
 	return _c
 }
 
-func (_c *mockK8sManager_GetEventRecorder_Call) RunAndReturn(run func(string) events.EventRecorder) *mockK8sManager_GetEventRecorder_Call {
+func (_c *mockK8sManager_GetEventRecorder_Call) RunAndReturn(run func(string) recorder.EventRecorder) *mockK8sManager_GetEventRecorder_Call {
 	_c.Call.Return(run)
 	return _c
 }
