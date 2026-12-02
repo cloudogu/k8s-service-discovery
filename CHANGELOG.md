@@ -8,9 +8,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 - [#129] Self-signed certificates no longer set the FQDN as common name (CN), so FQDNs longer than 64 characters are supported (update cesapp-lib to v0.19.0)
 
-### Security
-- [#129] Update traefik to v3.8.0, go-jose to v4.1.9 and OpenTelemetry to v1.47.0 to fix various CVEs
-
 ## [v6.1.6] - 2026-11-25
 ### Added
 - [#127] exposition-crd as component dependency
